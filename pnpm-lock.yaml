@@ -134,6 +134,9 @@ importers:
       embla-carousel-react:
         specifier: 8.5.1
         version: 8.5.1(react@19.1.0)
+      emoji-ascii:
+        specifier: ^0.2.0
+        version: 0.2.0(react@19.1.0)
       fs:
         specifier: 0.0.1-security
         version: 0.0.1-security
@@ -1616,6 +1619,18 @@ packages:
 
   embla-carousel@8.5.1:
     resolution: {integrity: sha512-JUb5+FOHobSiWQ2EJNaueCNT/cQU9L6XWBbWmorWPQT9bkbk+fhsuLr8wWrzXKagO3oWszBO7MSx+GfaRk4E6A==}
+
+  emoji-ascii@0.2.0:
+    resolution: {integrity: sha512-cBNx9KO/Q3oQU+ztV0WzRJBxct8qZRuMIfq7XZrsRZn/qGhLIZO3W7l4LyJ1Sq6HtTDyVUCYBuaBbV0QdAaGXA==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@resvg/resvg-js': ^2.6.0
+      react: '>=18'
+    peerDependenciesMeta:
+      '@resvg/resvg-js':
+        optional: true
+      react:
+        optional: true
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -4004,6 +4019,10 @@ snapshots:
       embla-carousel: 8.5.1
 
   embla-carousel@8.5.1: {}
+
+  emoji-ascii@0.2.0(react@19.1.0):
+    optionalDependencies:
+      react: 19.1.0
 
   emoji-regex@8.0.0: {}
 

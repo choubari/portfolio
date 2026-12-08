@@ -12,6 +12,7 @@ export default async function BlogIndexPage() {
   return (
     <>
       <PageTitle
+        emoji="✍️"
         lede="Unfrequent thoughts, ideas, and experiences."
       >
         Blog
