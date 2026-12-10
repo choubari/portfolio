@@ -99,24 +99,14 @@ export function Footer() {
             source code ↗
           </a>
         </div>
-        <p className="mono mt-3">
-          Emoji art by{" "}
-          <a
-            href="https://github.com/jdecked/twemoji"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline underline-offset-4 hover:text-[var(--brown-deep)]"
-          >
-            Twemoji
-          </a>{" "}
-          (CC-BY 4.0), animated with{" "}
-          <a
-            href="https://www.npmjs.com/package/emoji-ascii"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline underline-offset-4 hover:text-[var(--brown-deep)]"
-          >
+        <p className="mono mt-3 text-xs">
+          Animated emojis with{" "}
+          <a href="https://www.npmjs.com/package/emoji-ascii" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-[var(--brown-deep)]">
             emoji-ascii
+          </a>
+          , art by{" "}
+          <a href="https://github.com/jdecked/twemoji" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-[var(--brown-deep)]">
+            Twemoji
           </a>
         </p>
       </div>

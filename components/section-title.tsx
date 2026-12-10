@@ -1,11 +1,11 @@
 import { cn } from "@/lib/utils";
 import { EmojiArt } from "@/components/emoji-art";
+import type { EmojiAsciiAnimationProps } from "emoji-ascii/react";
 
 interface PageTitleProps {
   children: React.ReactNode;
   lede?: React.ReactNode;
-  /** Animated ASCII emoji shown beside the title. */
-  emoji?: string;
+  emoji?: EmojiAsciiAnimationProps;
   className?: string;
 }
 
@@ -45,7 +45,7 @@ export function PageTitle({
       )}
     >
       <div className="flex min-w-0 flex-col gap-3">{text}</div>
-      <EmojiArt emoji={emoji} size={200} className="shrink-0" />
+      <EmojiArt columns={64} color="original" className="w-40 shrink-0 lg:w-48" {...emoji} />
     </header>
   );
 }

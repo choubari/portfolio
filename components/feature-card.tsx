@@ -1,4 +1,5 @@
 import { EmojiArt } from "@/components/emoji-art";
+import type { EmojiAsciiAnimationProps } from "emoji-ascii/react";
 import { cn } from "@/lib/utils";
 
 /**
@@ -10,13 +11,11 @@ import { cn } from "@/lib/utils";
  */
 export function FeatureCard({
   emoji,
-  emojiOptions,
   title,
   children,
   className,
 }: {
-  emoji: string;
-  emojiOptions?: React.ComponentProps<typeof EmojiArt>["options"];
+  emoji: EmojiAsciiAnimationProps;
   title: string;
   children: React.ReactNode;
   className?: string;
@@ -31,12 +30,7 @@ export function FeatureCard({
         className
       )}
     >
-      <EmojiArt
-        emoji={emoji}
-        size={72}
-        color={{ mono: "#3A6CB4" }}
-        options={emojiOptions}
-      />
+      <EmojiArt columns={48} color={{ mono: "#3A6CB4" }} className="w-28" {...emoji} />
 
       <h3 className="mt-6 text-lg font-bold leading-snug">{title}</h3>
 

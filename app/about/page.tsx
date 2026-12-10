@@ -1,3 +1,4 @@
+import type { EmojiAsciiAnimationProps } from "emoji-ascii/react";
 import Link from "next/link";
 import Image from "next/image";
 import { PageTitle, SectionTitle } from "@/components/section-title";
@@ -6,34 +7,34 @@ import { FeatureCard } from "@/components/feature-card";
 import { fetchGithubRepos } from "@/lib/utils";
 import { AsciiButton } from "@/components/ascii-button";
 
-const HOW_I_WORK = [
+const HOW_I_WORK: { emoji: EmojiAsciiAnimationProps; title: string; body: string }[] = [
   {
-    emoji: "🧭",
+    emoji: { emoji: "🧭", effect: "wobble" },
     title: "Understand the business, not just the ticket",
     body: "I start with what the product and the business actually need, the deadline, the legacy system, the team's capacity. That context picks the architecture, not personal preference.",
   },
   {
-    emoji: "💡",
+    emoji: { emoji: "💡", effect: ["pulse", "sparkle"] },
     title: "Bring expertise beyond the code",
     body: "I don't just implement what's written in the spec, I weigh in on the decisions behind it, product and technical, because the right call often isn't a coding question.",
   },
   {
-    emoji: "🔬",
+    emoji: { emoji: "🔬", effect: "float" },
     title: "Solve the problem, not just the symptom",
     body: "Understanding why something breaks before deciding how to fix it, so the fix actually holds.",
   },
   {
-    emoji: "💎",
+    emoji: { emoji: "💎", effect: "shimmer" },
     title: "Craftsmanship, from pixel-perfect to strong infra",
     body: "The same care applies whether it's a UI detail or the infrastructure underneath, nothing gets the \u201cgood enough\u201d treatment.",
   },
   {
-    emoji: "🍰",
+    emoji: { emoji: "🍰", effect: "bounce" },
     title: "Ship in slices",
     body: "Small, releasable increments over big-bang launches, so there's something working and reviewable early rather than a reveal at the end.",
   },
   {
-    emoji: "🤖",
+    emoji: { emoji: "🤖", effect: "glitch" },
     title: "AI-assisted, agent-ready",
     body: "I use AI tooling throughout delivery, and I leave documentation and conventions structured so agents, and your team can pick up the codebase without me in the room.",
   },
@@ -49,7 +50,7 @@ export default async function AboutPage() {
           below the text once there is no room beside it. */}
       <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-16">
         <div className="min-w-0 flex-1">
-      <PageTitle emoji="👋" lede="Engineering, Educating, Entertaining.">
+      <PageTitle emoji={{ emoji: "👋", effect: "wobble" }} lede="Engineering, Educating, Entertaining.">
         Meet Kawtar
       </PageTitle>
 
