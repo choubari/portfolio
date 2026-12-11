@@ -6,9 +6,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { Footer } from "@/components/footer";
 import { Navbar } from "@/components/navbar";
 import { siteConfig } from "@/config/site";
-import SpeedInsight from "@/components/metrics/speed-insight";
 import AuthProvider from "@/components/auth-provider";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Toaster } from "sonner";
 
 const sans = Plus_Jakarta_Sans({
@@ -97,7 +95,6 @@ export default function RootLayout({
                 id="main"
                 className="flex flex-1 flex-col pt-24"
               >
-                <SpeedInsight />
                 <div className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-[var(--edge)]">
                   {children}
                 </div>
@@ -105,7 +102,6 @@ export default function RootLayout({
               <Footer />
             </div>
             <Toaster richColors theme="light" />
-            <SpeedInsights />
           </AuthProvider>
         </ThemeProvider>
       </body>

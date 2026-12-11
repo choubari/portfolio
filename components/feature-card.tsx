@@ -1,4 +1,5 @@
-import type { LucideIcon } from "lucide-react";
+import { EmojiArt } from "@/components/emoji-art";
+import type { EmojiAsciiAnimationProps } from "emoji-ascii/react";
 import { cn } from "@/lib/utils";
 
 /**
@@ -9,12 +10,12 @@ import { cn } from "@/lib/utils";
  * coloured — and hover moves the card, not the icon's background.
  */
 export function FeatureCard({
-  icon: Icon,
+  art,
   title,
   children,
   className,
 }: {
-  icon: LucideIcon;
+  art: EmojiAsciiAnimationProps;
   title: string;
   children: React.ReactNode;
   className?: string;
@@ -29,11 +30,7 @@ export function FeatureCard({
         className
       )}
     >
-      <Icon
-        className="h-9 w-9 text-[var(--accent)]"
-        strokeWidth={1.5}
-        aria-hidden="true"
-      />
+      <EmojiArt columns={48} color={{ mono: "#3A6CB4" }} className="w-20" {...art} />
 
       <h3 className="mt-6 text-lg font-bold leading-snug">{title}</h3>
 

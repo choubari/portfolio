@@ -37,6 +37,7 @@ export function TalksClient() {
   return (
     <div className="py-14 sm:py-20">
       <PageTitle
+        art={{ emoji: "🎙️", columns: 76, effect: "sparkle" }}
 
         lede="Wearing my speaker hat because sharing is caring!"
       >

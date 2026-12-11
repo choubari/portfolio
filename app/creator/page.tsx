@@ -54,6 +54,7 @@ export default async function Creator() {
   return (
     <div className="py-14 sm:py-20">
       <PageTitle
+        art={{ emoji: "🎬", effect: "reveal", fps: 10 }}
         lede="Educating yet entertaining content for the dev community."
       >
         Content Creation
