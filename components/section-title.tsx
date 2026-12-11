@@ -5,14 +5,14 @@ import type { EmojiAsciiAnimationProps } from "emoji-ascii/react";
 interface PageTitleProps {
   children: React.ReactNode;
   lede?: React.ReactNode;
-  emoji?: EmojiAsciiAnimationProps;
+  art?: EmojiAsciiAnimationProps;
   className?: string;
 }
 
 export function PageTitle({
   children,
   lede,
-  emoji,
+  art,
   className,
 }: PageTitleProps) {
   const text = (
@@ -34,7 +34,7 @@ export function PageTitle({
     </>
   );
 
-  if (!emoji) {
+  if (!art) {
     return <header className={cn("flex flex-col gap-3", className)}>{text}</header>;
   }
   return (
@@ -45,7 +45,7 @@ export function PageTitle({
       )}
     >
       <div className="flex min-w-0 flex-col gap-3">{text}</div>
-      <EmojiArt columns={64} color="original" className="w-40 shrink-0 lg:w-48" {...emoji} />
+      <EmojiArt columns={64} color="original" className="w-40 shrink-0 lg:w-48" {...art} />
     </header>
   );
 }

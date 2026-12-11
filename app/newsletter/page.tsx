@@ -11,6 +11,7 @@ export default async function NewsletterPage() {
   return (
     <div className="py-14 sm:py-20">
       <PageTitle
+        art={{ emoji: "📬", effect: "float" }}
         lede="The One Place to Learn, Laugh, and Level Up Your Coding Skills!"
       >
         {NEWSLETTER_FEED.title}

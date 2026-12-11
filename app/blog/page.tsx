@@ -12,7 +12,7 @@ export default async function BlogIndexPage() {
   return (
     <>
       <PageTitle
-        emoji={{ emoji: "✍️", effect: "float" }}
+        art={{ emoji: "✍️", effect: "float" }}
         lede="Unfrequent thoughts, ideas, and experiences."
       >
         Blog

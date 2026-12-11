@@ -9,7 +9,7 @@ export default async function OSS() {
   return (
     <div className="py-14 sm:py-20">
       <PageTitle
-        emoji={{ emoji: "🌍", effect: "shimmer" }}
+        art={{ emoji: "🌍", effect: "shimmer", fps: 10 }}
         lede="Projects I've built and shared publicly."
       >
         Open Source

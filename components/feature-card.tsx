@@ -10,12 +10,12 @@ import { cn } from "@/lib/utils";
  * coloured — and hover moves the card, not the icon's background.
  */
 export function FeatureCard({
-  emoji,
+  art,
   title,
   children,
   className,
 }: {
-  emoji: EmojiAsciiAnimationProps;
+  art: EmojiAsciiAnimationProps;
   title: string;
   children: React.ReactNode;
   className?: string;
@@ -30,7 +30,7 @@ export function FeatureCard({
         className
       )}
     >
-      <EmojiArt columns={48} color={{ mono: "#3A6CB4" }} className="w-28" {...emoji} />
+      <EmojiArt columns={48} color={{ mono: "#3A6CB4" }} className="w-20" {...art} />
 
       <h3 className="mt-6 text-lg font-bold leading-snug">{title}</h3>
 

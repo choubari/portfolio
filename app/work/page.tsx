@@ -27,7 +27,7 @@ export default async function WorkPage() {
   return (
     <div className="py-14 sm:py-20">
       <PageTitle
-        emoji={{ emoji: "💻", effect: "scan" }}
+        art={{ emoji: "💻", effect: "scan", fps: 10 }}
         lede="Where I've worked, what I've shipped, and what I maintain in the open."
       >
         Work
