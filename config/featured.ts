@@ -34,10 +34,10 @@ export const FeaturedProjectNames: string[] = [
  * Leave empty to fall back to the first six the CMS returns.
  */
 export const FeaturedTestimonialIds: number[] = [
-  22, // Aditya Sharan — Software Engineer, Google
-  30, // Lahoucine Karroum — Frontend developer, CODPARTNER
+  33, // Erwan Baynaud — Founder, Alobees
   1, // Kevin Z. — Developer, PayFit
   23, // Pierre Burgy — Co-founder & CEO, Strapi.io
+  22, // Aditya Sharan — Software Engineer, Google
   10, // Soufiane Ezzaim — Regional Operations Manager, ExpertEye
   12, // Amine Kili — Co-Founder & CTO
   18, // Aymane Helfa — UX/UI Designer, Orange
