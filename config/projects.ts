@@ -34,7 +34,7 @@ export const Projects: Project[] = [
     tagline:
       "Browse your exported TV Time watch history after the shutdown, enriched live from TMDB and TheTVDB.",
     href: "https://github.com/choubari/rip-tv-time",
-    image: "/projects/tv-tracker.png",
+    image: "/projects/tv-tracker.webp",
     stack: ["TypeScript", "Cloudflare Workers"],
   },
   {
