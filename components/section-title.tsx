@@ -1,18 +1,22 @@
 import { cn } from "@/lib/utils";
+import { EmojiArt } from "@/components/emoji-art";
+import type { EmojiAsciiAnimationProps } from "emoji-ascii/react";
 
 interface PageTitleProps {
   children: React.ReactNode;
   lede?: React.ReactNode;
+  art?: EmojiAsciiAnimationProps;
   className?: string;
 }
 
 export function PageTitle({
   children,
   lede,
+  art,
   className,
 }: PageTitleProps) {
-  return (
-    <header className={cn("flex flex-col gap-3", className)}>
+  const text = (
+    <>
         <h1
           className="display rise text-balance"
           style={{ "--rise-delay": "60ms" } as React.CSSProperties}
@@ -27,6 +31,21 @@ export function PageTitle({
             {lede}
           </p>
         )}
+    </>
+  );
+
+  if (!art) {
+    return <header className={cn("flex flex-col gap-3", className)}>{text}</header>;
+  }
+  return (
+    <header
+      className={cn(
+        "flex flex-col-reverse items-start gap-6 sm:flex-row sm:items-center sm:justify-between",
+        className
+      )}
+    >
+      <div className="flex min-w-0 flex-col gap-3">{text}</div>
+      <EmojiArt columns={64} color="original" className="w-40 shrink-0 lg:w-48" {...art} />
     </header>
   );
 }

@@ -15,7 +15,7 @@ export default async function TestimonialsPage() {
         <ToastClient />
       </Suspense>
 
-      <PageTitle lede="What they're saying.">
+      <PageTitle art={{ emoji: "💬", effect: "bounce" }} lede="What they're saying.">
         Testimonials
       </PageTitle>
 
