@@ -1,0 +1,3 @@
+ignoredOptionalDependencies:
+  # next.config sets images.unoptimized, so Next never needs sharp
+  - sharp
