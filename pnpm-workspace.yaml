@@ -1,3 +1,7 @@
 ignoredOptionalDependencies:
   # next.config sets images.unoptimized, so Next never needs sharp
   - sharp
+overrides:
+  # next pins an old postcss; yaml is an optional peer of the Tailwind toolchain
+  "next>postcss": ^8.5.23
+  "yaml@2": ^2.8.3
