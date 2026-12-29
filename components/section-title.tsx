@@ -45,7 +45,7 @@ export function PageTitle({
       )}
     >
       <div className="flex min-w-0 flex-col gap-3">{text}</div>
-      <EmojiArt columns={64} color="original" className="w-28 shrink-0 sm:w-40 lg:w-48" {...art} />
+      <EmojiArt columns={64} color="original" className="w-40 shrink-0 lg:w-48" {...art} />
     </header>
   );
 }
