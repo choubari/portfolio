@@ -14,6 +14,14 @@ export type Project = {
 
 export const Projects: Project[] = [
   {
+    name: "emoji-ascii",
+    tagline:
+      "Turn any emoji into ASCII art, still or animated. A zero-dependency npm package, with a Studio to tune it live and copy the code.",
+    href: "https://ascii.choubari.com",
+    image: "/projects/emoji-ascii.png",
+    stack: ["TypeScript", "React", "npm"],
+  },
+  {
     name: "Parlons",
     tagline:
       "Speak French out loud, in real situations. Pick a situation, talk to your avatar, and get your spelling, grammar and conjugation corrected, live and in a full report.",
