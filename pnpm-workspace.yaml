@@ -1,6 +1,8 @@
 ignoredOptionalDependencies:
   # next.config sets images.unoptimized, so Next never needs sharp
   - sharp
+minimumReleaseAgeExclude:
+  - emoji-ascii@0.4.0
 overrides:
   # next pins an old postcss; yaml is an optional peer of the Tailwind toolchain
   "next>postcss": ^8.5.23
