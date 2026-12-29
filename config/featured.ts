@@ -21,6 +21,7 @@ export const FeaturedTalkTitles: string[] = [
  * homepage but not on /work.
  */
 export const FeaturedProjectNames: string[] = [
+  "emoji-ascii",
   "Parlons",
   "url-to-markdown",
   "Closer",
